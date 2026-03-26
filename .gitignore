@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and training outputs
+train/quad/logs/
+train/pendulum/logs/
+logs/
+
+# Saved models / checkpoints
+*.pkl
+*.pt
+*.pth
+*.npz
+*.npy
+
+# Plot outputs
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# JAX / XLA compilation cache
+/tmp/jax_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
